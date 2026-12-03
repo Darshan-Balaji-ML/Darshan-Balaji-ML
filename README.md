@@ -2,7 +2,7 @@
 
 Data Science & Journalism student at Northeastern University, 
 building at the intersection of machine learning and sports analytics. 
-Available for co-op July–December 2026.
+
 
 ## Skills
 **Languages:** Python, SQL, HTML/CSS, TypeScript  
